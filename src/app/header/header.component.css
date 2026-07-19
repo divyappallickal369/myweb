@@ -1,0 +1,26 @@
+<<<<<<< HEAD
+=======
+.container{
+  display: flex;
+}
+.item{
+  width:200px;
+  height: 200px;
+  background-color: aqua;
+  color: black;
+  padding: 20px;
+}
+.item1{
+  background-color: green;
+}
+.item2{
+  background-color:blue;
+}
+.item3{
+  background-color: red;
+}
+.item4{
+  background-color:yellow;
+}
+
+>>>>>>> f95f269 (my featute modified)
